@@ -1,0 +1,77 @@
+.banner {
+    margin-top: -65px;
+    background-color: #dbcbb8;
+
+}
+
+.add {
+    font-size: 60px;
+}
+
+.colour {
+    background-color: #8f6d4e;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.colour:hover {
+    background-color: black;
+    color: white;
+}
+
+.align {
+    padding: 75px;
+    max-width: 1200px;
+}
+
+.max {
+    max-width: 1140px;
+    padding: 60px 20px;
+    margin: 0 auto;
+}
+
+.mad {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.gray {
+    color: #8F6D4E;
+    ;
+}
+
+.black {
+    color: #616161;
+    ;
+}
+
+.ADD {
+    background-color: #F6F1EA;
+}
+
+.bk {
+    background-color: white;
+}
+
+.dotun {
+    font-size: 90px;
+
+}
+
+.lastbk {
+    background-color: #8f6d4e;
+}
+
+.nn {
+    max-width: 1140px;
+    padding: 60px 20px;
+    margin: -100px auto;
+}
+
+.skill img {
+    width: 22px;
+    height: auto;
+}
+
+.full {
+    margin-left: 538px;
+}
